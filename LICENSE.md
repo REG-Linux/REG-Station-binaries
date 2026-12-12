@@ -15,7 +15,6 @@ under different licences. They are listed below.
 ## 1. Proprietary components
 
 - `/usr/bin/regstation` (REG-Station, the REG-Linux frontend)
-- its translations, `/usr/share/locale/*/LC_MESSAGES/regstation.mo`
 - its data files under `/usr/share/regstation/`, except those listed in
   section 2
 
@@ -24,12 +23,18 @@ REG-Station is proprietary. Its source code is not published.
 You may:
 
 - install and use it on a device running REG-Linux;
-- redistribute it unmodified, either as part of an official or unmodified
-  REG-Linux image or inside the archive it shipped in, provided this file
+- customise your own system in any way, for your own use: change its
+  themes, settings and data files, and modify or replace REG-Station
+  itself;
+- redistribute it unmodified, only as part of an official REG-Linux image
+  or from an official REG-Linux repository (such as
+  https://github.com/REG-Linux/REG-Station-binaries), provided this file
   goes with it.
 
 You may not:
 
+- distribute it in any other way, including inside a modified or
+  third-party system image, even unmodified;
 - distribute modified copies;
 - sell it on its own;
 - use it outside REG-Linux.
@@ -49,6 +54,12 @@ REG-Station includes open-source code compiled into the binary
 stb, RapidJSON, glslang, SPIRV-Cross, libyuv, FlatBuffers, libra and
 others), and installs fonts under their own licences (Apache-2.0,
 SIL OFL 1.1, Ubuntu Font Licence).
+
+Its translations, `/usr/share/locale/*/LC_MESSAGES/regstation.mo`, are
+not proprietary. They come from Batocera.linux's translations, adapted
+to REG-Station's strings, and are distributed under the Creative Commons
+Attribution-NonCommercial-ShareAlike licence (CC BY-NC-SA) that
+Batocera.linux states for them. They may not be used commercially.
 
 Their copyright notices and licence texts are in
 `/usr/share/regstation/THIRD_PARTY_LICENSES`, which ships with every
